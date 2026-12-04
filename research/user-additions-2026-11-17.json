@@ -212,5 +212,30 @@
     "coverVerification": "russian-cover-and-isbn-matched",
     "visualVerification": "russian-title-and-isbn-reviewed",
     "topicCodes": ["misc"]
+  },
+  {
+    "url": "https://www.oreilly.com/library/view/javatm-puzzlers-traps/032133678X/frontm.html",
+    "title": "Java Puzzlers: Traps, Pitfalls, and Corner Cases",
+    "cover": "user-provided",
+    "publisher": "Addison-Wesley Professional",
+    "authors": ["Joshua Bloch", "Neal Gafter"],
+    "isbn": "032133678X",
+    "year": "2005",
+    "yearKind": "publication",
+    "pages": "312",
+    "futureYear": false,
+    "isbnNormalized": "032133678X",
+    "coverSource": "User-provided attachment: codex-clipboard-f01ec0f8-7f6a-4ac5-aae1-dc5150f4b968.png",
+    "coverSourceType": "user-provided",
+    "notes": [],
+    "verificationNotes": ["Англоязычное издание добавлено по прямому запросу пользователя; метаданные сверены по странице издателя, обложка предоставлена пользователем."],
+    "coverPath": "covers/032133678X.jpg",
+    "width": 525,
+    "height": 662,
+    "sha256": "3e3814c5d76231424746e7b2fa9010ac1034b16fcd054f589e2d1775f4146100",
+    "coverStatus": "user-provided",
+    "coverVerification": "publisher-cover-and-isbn-matched",
+    "visualVerification": "title-and-edition-reviewed",
+    "topicCodes": ["java"]
   }
 ]

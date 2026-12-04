@@ -886,6 +886,11 @@
       "url": "https://ik.imagekit.io/bookshelf/covers/9785970605929.jpg",
       "fileId": "6b07dac8ead997d09a2ad886",
       "filePath": "/covers/9785970605929.jpg"
+    },
+    "032133678X": {
+      "url": "https://ik.imagekit.io/bookshelf/covers/032133678X.jpg",
+      "fileId": "6b129d56ead997d09ac2f53b",
+      "filePath": "/covers/032133678X.jpg"
     }
   }
 }

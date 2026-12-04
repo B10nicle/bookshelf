@@ -3466,6 +3466,26 @@
       ],
       "coverUrl": "https://ik.imagekit.io/bookshelf/covers/9785970605929.jpg",
       "sourceUrl": "https://www.dmkpress.com/catalog/computer/databases/978-5-97060-592-9/"
+    },
+    {
+      "id": "032133678X",
+      "isbn": "032133678X",
+      "title": "Java Puzzlers: Traps, Pitfalls, and Corner Cases",
+      "workId": "isbn-032133678X",
+      "workTitle": "Java Puzzlers: Traps, Pitfalls, and Corner Cases",
+      "authors": [
+        "Joshua Bloch",
+        "Neal Gafter"
+      ],
+      "publisher": "Addison-Wesley Professional",
+      "year": "2005",
+      "edition": "",
+      "topics": [
+        "java",
+        "jvm"
+      ],
+      "coverUrl": "https://ik.imagekit.io/bookshelf/covers/032133678X.jpg",
+      "sourceUrl": "https://www.oreilly.com/library/view/javatm-puzzlers-traps/032133678X/frontm.html"
     }
   ]
 }

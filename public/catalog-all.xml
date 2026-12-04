@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalog version="1" researchedAt="2026-11-04" completeness="partial" count="302">
+<catalog version="1" researchedAt="2026-11-04" completeness="partial" count="303">
   <scope>Русскоязычные издания по JVM, языкам JVM, Kafka, компиляторам и DDD. Одна запись на ISBN; полнота рынка не подтверждена.</scope>
   <books>
     <book id="isbn-9785446113149" status="publisher-sourced" workId="isbn-9785446113149">
@@ -8383,6 +8383,34 @@
       <source checkedAt="2026-11-04" access="search-index">https://www.dmkpress.com/catalog/computer/databases/978-5-97060-592-9/</source>
       <verificationNotes>
         <note>Метаданные сверены по странице издательства «ДМК Пресс»; обложка предоставлена пользователем.</note>
+      </verificationNotes>
+      <notes />
+    </book>
+    <book id="isbn-032133678X" status="cross-checked" workId="isbn-032133678X">
+      <title lang="ru">Java Puzzlers: Traps, Pitfalls, and Corner Cases</title>
+      <authors>
+        <author>Joshua Bloch</author>
+        <author>Neal Gafter</author>
+      </authors>
+      <publisher>Addison-Wesley Professional</publisher>
+      <isbn>032133678X</isbn>
+      <pages>312</pages>
+      <year kind="publication">2005</year>
+      <topics>
+        <topic code="java" />
+        <topic code="jvm" />
+      </topics>
+      <cover sourceType="user-provided" kind="cover" visualVerification="title-and-edition-reviewed">
+        <url>user-provided</url>
+        <localPath>covers/032133678X.jpg</localPath>
+        <sourceUrl>User-provided attachment: codex-clipboard-f01ec0f8-7f6a-4ac5-aae1-dc5150f4b968.png</sourceUrl>
+        <width>525</width>
+        <height>662</height>
+        <sha256>3e3814c5d76231424746e7b2fa9010ac1034b16fcd054f589e2d1775f4146100</sha256>
+      </cover>
+      <source checkedAt="2026-11-04" access="publisher-page">https://www.oreilly.com/library/view/javatm-puzzlers-traps/032133678X/frontm.html</source>
+      <verificationNotes>
+        <note>Англоязычное издание добавлено по прямому запросу пользователя; метаданные сверены по странице издателя, обложка предоставлена пользователем.</note>
       </verificationNotes>
       <notes />
     </book>
