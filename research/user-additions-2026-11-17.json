@@ -237,5 +237,30 @@
     "coverVerification": "publisher-cover-and-isbn-matched",
     "visualVerification": "title-and-edition-reviewed",
     "topicCodes": ["java"]
+  },
+  {
+    "url": "https://alpinabook.ru/catalog/book-nauka-o-dannykh/",
+    "title": "Наука о данных: Базовый курс",
+    "cover": "publisher",
+    "publisher": "Альпина Паблишер",
+    "authors": ["Джон Келлехер", "Брендан Тирни"],
+    "isbn": "978-5-9614-3170-4",
+    "year": "2020",
+    "yearKind": "publication",
+    "pages": "222",
+    "futureYear": false,
+    "isbnNormalized": "9785961431704",
+    "coverSource": "https://alpinabook.ru/upload/iblock/573/57335af150ec1648f0752f4ad13a1e51.jpg",
+    "coverSourceType": "publisher",
+    "notes": [],
+    "verificationNotes": ["Метаданные и обложка сверены по странице издательства «Альпина Паблишер»."],
+    "coverPath": "covers/9785961431704.jpg",
+    "width": 1230,
+    "height": 1822,
+    "sha256": "d262312263c717941c1be096cd708fbe6982855c20e07d407ba3a90ac983e302",
+    "coverStatus": "publisher",
+    "coverVerification": "publisher-cover-and-isbn-matched",
+    "visualVerification": "russian-title-reviewed",
+    "topicCodes": ["data-science"]
   }
 ]

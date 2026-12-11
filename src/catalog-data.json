@@ -3486,6 +3486,25 @@
       ],
       "coverUrl": "https://ik.imagekit.io/bookshelf/covers/032133678X.jpg",
       "sourceUrl": "https://www.oreilly.com/library/view/javatm-puzzlers-traps/032133678X/frontm.html"
+    },
+    {
+      "id": "9785961431704",
+      "isbn": "978-5-9614-3170-4",
+      "title": "Наука о данных: Базовый курс",
+      "workId": "isbn-9785961431704",
+      "workTitle": "Наука о данных: Базовый курс",
+      "authors": [
+        "Джон Келлехер",
+        "Брендан Тирни"
+      ],
+      "publisher": "Альпина Паблишер",
+      "year": "2020",
+      "edition": "",
+      "topics": [
+        "data-science"
+      ],
+      "coverUrl": "https://ik.imagekit.io/bookshelf/covers/9785961431704.jpg",
+      "sourceUrl": "https://alpinabook.ru/catalog/book-nauka-o-dannykh/"
     }
   ]
 }

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalog version="1" researchedAt="2026-11-04" completeness="partial" count="303">
+<catalog version="1" researchedAt="2026-11-04" completeness="partial" count="304">
   <scope>Русскоязычные издания по JVM, языкам JVM, Kafka, компиляторам и DDD. Одна запись на ISBN; полнота рынка не подтверждена.</scope>
   <books>
     <book id="isbn-9785446113149" status="publisher-sourced" workId="isbn-9785446113149">
@@ -8411,6 +8411,33 @@
       <source checkedAt="2026-11-04" access="publisher-page">https://www.oreilly.com/library/view/javatm-puzzlers-traps/032133678X/frontm.html</source>
       <verificationNotes>
         <note>Англоязычное издание добавлено по прямому запросу пользователя; метаданные сверены по странице издателя, обложка предоставлена пользователем.</note>
+      </verificationNotes>
+      <notes />
+    </book>
+    <book id="isbn-9785961431704" status="cross-checked" workId="isbn-9785961431704">
+      <title lang="ru">Наука о данных: Базовый курс</title>
+      <authors>
+        <author>Джон Келлехер</author>
+        <author>Брендан Тирни</author>
+      </authors>
+      <publisher>Альпина Паблишер</publisher>
+      <isbn>978-5-9614-3170-4</isbn>
+      <pages>222</pages>
+      <year kind="publication">2020</year>
+      <topics>
+        <topic code="data-science" />
+      </topics>
+      <cover sourceType="publisher" kind="cover" visualVerification="russian-title-reviewed">
+        <url>publisher</url>
+        <localPath>covers/9785961431704.jpg</localPath>
+        <sourceUrl>https://alpinabook.ru/upload/iblock/573/57335af150ec1648f0752f4ad13a1e51.jpg</sourceUrl>
+        <width>1230</width>
+        <height>1822</height>
+        <sha256>d262312263c717941c1be096cd708fbe6982855c20e07d407ba3a90ac983e302</sha256>
+      </cover>
+      <source checkedAt="2026-11-04" access="publisher-page">https://alpinabook.ru/catalog/book-nauka-o-dannykh/</source>
+      <verificationNotes>
+        <note>Метаданные и обложка сверены по странице издательства «Альпина Паблишер».</note>
       </verificationNotes>
       <notes />
     </book>

@@ -891,6 +891,11 @@
       "url": "https://ik.imagekit.io/bookshelf/covers/032133678X.jpg",
       "fileId": "6b129d56ead997d09ac2f53b",
       "filePath": "/covers/032133678X.jpg"
+    },
+    "9785961431704": {
+      "url": "https://ik.imagekit.io/bookshelf/covers/9785961431704.jpg",
+      "fileId": "6b1bbf54ead997d09a15773c",
+      "filePath": "/covers/9785961431704.jpg"
     }
   }
 }

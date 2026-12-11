@@ -83,11 +83,11 @@ xml('review.xml',[r for r in records if r['status']=='needs-review'])
 xml('catalog-all.xml',records)
 xml('excluded.xml',[r for r in records if r['status']=='excluded'])
 esc=lambda s:html.escape(str(s),quote=True)
-labels={'misc':'Разное','hibernate':'Hibernate','kafka':'Kafka','groovy':'Groovy / Grails','java':'Java','kotlin':'Kotlin','scala':'Scala','jvm':'JVM','architecture':'Архитектура','spring':'Spring','compilers':'Компиляторы','ddd':'DDD','dsl':'DSL','android':'Android','algorithms':'Алгоритмы','tools':'Инструменты','related':'Другое'}
+labels={'misc':'Разное','hibernate':'Hibernate','kafka':'Kafka','groovy':'Groovy / Grails','java':'Java','kotlin':'Kotlin','scala':'Scala','jvm':'JVM','architecture':'Архитектура','data-science':'Data Science','spring':'Spring','compilers':'Компиляторы','ddd':'DDD','dsl':'DSL','android':'Android','algorithms':'Алгоритмы','tools':'Инструменты','related':'Другое'}
 counts=collections.Counter(r['status'] for r in records)
 active=sum(r['status'] not in ('excluded','needs-review') for r in records)
 publisher_options=''.join('<option value="'+esc(v)+'">'+esc(v)+'</option>' for v in sorted({r['publisher'] for r in records if r['status'] not in ('excluded','needs-review')}))
-quick_topics=['java','spring','kotlin','scala','jvm','architecture','algorithms','ddd','hibernate','compilers','kafka','misc']
+quick_topics=['java','spring','kotlin','scala','jvm','architecture','data-science','algorithms','ddd','hibernate','compilers','kafka','misc']
 topic_buttons='<button type="button" data-topic="" aria-pressed="true">Все книги</button>'+''.join('<button type="button" data-topic="'+k+'" aria-pressed="false">'+labels[k]+'</button>' for k in quick_topics)
 new_ids={r['isbnNormalized'] for r in json.loads((ROOT/'research/additions-verified.json').read_text())}
 cards=[]
