@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalog version="1" researchedAt="2026-11-04" completeness="partial" count="304">
+<catalog version="1" researchedAt="2026-11-04" completeness="partial" count="307">
   <scope>Русскоязычные издания по JVM, языкам JVM, Kafka, компиляторам и DDD. Одна запись на ISBN; полнота рынка не подтверждена.</scope>
   <books>
     <book id="isbn-9785446113149" status="publisher-sourced" workId="isbn-9785446113149">
@@ -8438,6 +8438,86 @@
       <source checkedAt="2026-11-04" access="publisher-page">https://alpinabook.ru/catalog/book-nauka-o-dannykh/</source>
       <verificationNotes>
         <note>Метаданные и обложка сверены по странице издательства «Альпина Паблишер».</note>
+      </verificationNotes>
+      <notes />
+    </book>
+    <book id="isbn-9785977567237" status="cross-checked" workId="isbn-9785977567237">
+      <title lang="ru">От монолита к микросервисам</title>
+      <authors>
+        <author>Сэм Ньюмен</author>
+      </authors>
+      <publisher>БХВ-Петербург</publisher>
+      <isbn>978-5-9775-6723-7</isbn>
+      <pages>272</pages>
+      <year kind="publication">2026</year>
+      <topics>
+        <topic code="architecture" />
+      </topics>
+      <cover sourceType="publisher" kind="cover" visualVerification="russian-title-and-isbn-reviewed">
+        <url>publisher</url>
+        <localPath>covers/9785977567237.jpg</localPath>
+        <sourceUrl>https://bhv.ru/wp-content/uploads/2021/01/2757_978-5-9775-6723-7.jpg</sourceUrl>
+        <width>492</width>
+        <height>700</height>
+        <sha256>e84725955899f72aab5c3950d857829f580007a2454b9b158c3de65c06188c34</sha256>
+      </cover>
+      <source checkedAt="2026-11-04" access="publisher-page">https://bhv.ru/product/ot-monolita-k-mikroservisam/</source>
+      <verificationNotes>
+        <note>Метаданные и обложка сверены по странице издательства «БХВ-Петербург».</note>
+      </verificationNotes>
+      <notes />
+    </book>
+    <book id="isbn-9785446117345" status="cross-checked" workId="isbn-9785446117345">
+      <title lang="ru">Data Science для карьериста</title>
+      <authors>
+        <author>Жаклин Нолис</author>
+        <author>Эмили Робинсон</author>
+      </authors>
+      <publisher>Питер</publisher>
+      <isbn>978-5-4461-1734-5</isbn>
+      <pages>368</pages>
+      <year kind="publication">2021</year>
+      <topics>
+        <topic code="data-science" />
+      </topics>
+      <cover sourceType="publisher" kind="cover" visualVerification="russian-title-and-isbn-reviewed">
+        <url>publisher</url>
+        <localPath>covers/9785446117345.jpg</localPath>
+        <sourceUrl>https://cdn.insales-shop.ru/images/products/1/3742/450277022/44611734.jpg</sourceUrl>
+        <width>1450</width>
+        <height>2048</height>
+        <sha256>c7c27c6fc4a3d6eab691eebcd8f2707701bdf01e186601548f18f92270a3cd1f</sha256>
+      </cover>
+      <source checkedAt="2026-11-04" access="publisher-page">https://www.piter.com/product/data-science-dlya-karierista</source>
+      <verificationNotes>
+        <note>Метаданные и обложка сверены по странице издательства «Питер».</note>
+      </verificationNotes>
+      <notes />
+    </book>
+    <book id="isbn-9785041844745" status="cross-checked" workId="isbn-9785041844745">
+      <title lang="ru">Как быть успешным в Data Science: эффективное управление проектами и развитие профессиональной команды</title>
+      <authors>
+        <author>Цзикэ Чонг</author>
+        <author>Юэ Кэти Чанг</author>
+      </authors>
+      <publisher>Бомбора</publisher>
+      <isbn>978-5-04-184474-5</isbn>
+      <pages>640</pages>
+      <year kind="publication">2024</year>
+      <topics>
+        <topic code="data-science" />
+      </topics>
+      <cover sourceType="publisher" kind="cover" visualVerification="russian-title-and-isbn-reviewed">
+        <url>publisher</url>
+        <localPath>covers/9785041844745.jpg</localPath>
+        <sourceUrl>https://ndc.book24.ru/resize/820x1180/pim/products/images/fe/5a/018f613f-90c9-756c-9f41-93f597affe5a.jpg</sourceUrl>
+        <width>820</width>
+        <height>1176</height>
+        <sha256>1f576b1ec7ba81f60ec19b18a19d2ad0ad1b89f318aadd8f60cd357d2af5f470</sha256>
+      </cover>
+      <source checkedAt="2026-11-04" access="publisher-page">https://bombora.ru/book/88744/</source>
+      <verificationNotes>
+        <note>Метаданные сверены по странице издательства «Бомбора»; обложка сверена по карточке Book24, указанной пользователем.</note>
       </verificationNotes>
       <notes />
     </book>

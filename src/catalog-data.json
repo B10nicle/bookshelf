@@ -3505,6 +3505,62 @@
       ],
       "coverUrl": "https://ik.imagekit.io/bookshelf/covers/9785961431704.jpg",
       "sourceUrl": "https://alpinabook.ru/catalog/book-nauka-o-dannykh/"
+    },
+    {
+      "id": "9785977567237",
+      "isbn": "978-5-9775-6723-7",
+      "title": "От монолита к микросервисам",
+      "workId": "isbn-9785977567237",
+      "workTitle": "От монолита к микросервисам",
+      "authors": [
+        "Сэм Ньюмен"
+      ],
+      "publisher": "БХВ-Петербург",
+      "year": "2026",
+      "edition": "",
+      "topics": [
+        "architecture"
+      ],
+      "coverUrl": "https://ik.imagekit.io/bookshelf/covers/9785977567237.jpg",
+      "sourceUrl": "https://bhv.ru/product/ot-monolita-k-mikroservisam/"
+    },
+    {
+      "id": "9785446117345",
+      "isbn": "978-5-4461-1734-5",
+      "title": "Data Science для карьериста",
+      "workId": "isbn-9785446117345",
+      "workTitle": "Data Science для карьериста",
+      "authors": [
+        "Жаклин Нолис",
+        "Эмили Робинсон"
+      ],
+      "publisher": "Питер",
+      "year": "2021",
+      "edition": "",
+      "topics": [
+        "data-science"
+      ],
+      "coverUrl": "https://ik.imagekit.io/bookshelf/covers/9785446117345.jpg",
+      "sourceUrl": "https://www.piter.com/product/data-science-dlya-karierista"
+    },
+    {
+      "id": "9785041844745",
+      "isbn": "978-5-04-184474-5",
+      "title": "Как быть успешным в Data Science: эффективное управление проектами и развитие профессиональной команды",
+      "workId": "isbn-9785041844745",
+      "workTitle": "Как быть успешным в Data Science: эффективное управление проектами и развитие профессиональной команды",
+      "authors": [
+        "Цзикэ Чонг",
+        "Юэ Кэти Чанг"
+      ],
+      "publisher": "Бомбора",
+      "year": "2024",
+      "edition": "",
+      "topics": [
+        "data-science"
+      ],
+      "coverUrl": "https://ik.imagekit.io/bookshelf/covers/9785041844745.jpg",
+      "sourceUrl": "https://bombora.ru/book/88744/"
     }
   ]
 }
