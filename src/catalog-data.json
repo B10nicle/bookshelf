@@ -3561,6 +3561,24 @@
       ],
       "coverUrl": "https://ik.imagekit.io/bookshelf/covers/9785041844745.jpg",
       "sourceUrl": "https://bombora.ru/book/88744/"
+    },
+    {
+      "id": "9785446121410",
+      "isbn": "978-5-4461-2141-0",
+      "title": "Креативный программист",
+      "workId": "isbn-9785446121410",
+      "workTitle": "Креативный программист",
+      "authors": [
+        "Ваутер Грунефелд"
+      ],
+      "publisher": "Питер",
+      "year": "2024",
+      "edition": "",
+      "topics": [
+        "misc"
+      ],
+      "coverUrl": "https://ik.imagekit.io/bookshelf/covers/9785446121410.jpg",
+      "sourceUrl": "https://www.piter.com/product/kreativnyy-programmist"
     }
   ]
 }

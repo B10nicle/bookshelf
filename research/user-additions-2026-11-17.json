@@ -337,5 +337,30 @@
     "coverVerification": "publisher-cover-and-isbn-matched",
     "visualVerification": "russian-title-and-isbn-reviewed",
     "topicCodes": ["data-science"]
+  },
+  {
+    "url": "https://www.piter.com/product/kreativnyy-programmist",
+    "title": "Креативный программист",
+    "cover": "user-provided",
+    "publisher": "Питер",
+    "authors": ["Ваутер Грунефелд"],
+    "isbn": "978-5-4461-2141-0",
+    "year": "2024",
+    "yearKind": "publication",
+    "pages": "272",
+    "futureYear": false,
+    "isbnNormalized": "9785446121410",
+    "coverSource": "User-provided attachment: codex-clipboard-c037c794-12e3-4a96-b28c-cb3c80794474.png",
+    "coverSourceType": "user-provided",
+    "notes": [],
+    "verificationNotes": ["Метаданные сверены по странице издательства «Питер»; обложка предоставлена пользователем и соответствует ISBN."],
+    "coverPath": "covers/9785446121410.jpg",
+    "width": 650,
+    "height": 919,
+    "sha256": "04d46c71935fa8f7fcdaa5cc4eebf428d71e7a9ee6f50edfdd9255494a97dd11",
+    "coverStatus": "user-provided",
+    "coverVerification": "russian-cover-and-isbn-matched",
+    "visualVerification": "russian-title-and-isbn-reviewed",
+    "topicCodes": ["misc"]
   }
 ]

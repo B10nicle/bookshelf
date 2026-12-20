@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalog version="1" researchedAt="2026-11-04" completeness="partial" count="307">
+<catalog version="1" researchedAt="2026-11-04" completeness="partial" count="308">
   <scope>Русскоязычные издания по JVM, языкам JVM, Kafka, компиляторам и DDD. Одна запись на ISBN; полнота рынка не подтверждена.</scope>
   <books>
     <book id="isbn-9785446113149" status="publisher-sourced" workId="isbn-9785446113149">
@@ -8518,6 +8518,32 @@
       <source checkedAt="2026-11-04" access="publisher-page">https://bombora.ru/book/88744/</source>
       <verificationNotes>
         <note>Метаданные сверены по странице издательства «Бомбора»; обложка сверена по карточке Book24, указанной пользователем.</note>
+      </verificationNotes>
+      <notes />
+    </book>
+    <book id="isbn-9785446121410" status="cross-checked" workId="isbn-9785446121410">
+      <title lang="ru">Креативный программист</title>
+      <authors>
+        <author>Ваутер Грунефелд</author>
+      </authors>
+      <publisher>Питер</publisher>
+      <isbn>978-5-4461-2141-0</isbn>
+      <pages>272</pages>
+      <year kind="publication">2024</year>
+      <topics>
+        <topic code="misc" />
+      </topics>
+      <cover sourceType="user-provided" kind="cover" visualVerification="russian-title-and-isbn-reviewed">
+        <url>user-provided</url>
+        <localPath>covers/9785446121410.jpg</localPath>
+        <sourceUrl>User-provided attachment: codex-clipboard-c037c794-12e3-4a96-b28c-cb3c80794474.png</sourceUrl>
+        <width>650</width>
+        <height>919</height>
+        <sha256>04d46c71935fa8f7fcdaa5cc4eebf428d71e7a9ee6f50edfdd9255494a97dd11</sha256>
+      </cover>
+      <source checkedAt="2026-11-04" access="publisher-page">https://www.piter.com/product/kreativnyy-programmist</source>
+      <verificationNotes>
+        <note>Метаданные сверены по странице издательства «Питер»; обложка предоставлена пользователем и соответствует ISBN.</note>
       </verificationNotes>
       <notes />
     </book>
