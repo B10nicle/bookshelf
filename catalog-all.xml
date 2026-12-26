@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalog version="1" researchedAt="2026-11-04" completeness="partial" count="308">
+<catalog version="1" researchedAt="2026-11-04" completeness="partial" count="310">
   <scope>Русскоязычные издания по JVM, языкам JVM, Kafka, компиляторам и DDD. Одна запись на ISBN; полнота рынка не подтверждена.</scope>
   <books>
     <book id="isbn-9785446113149" status="publisher-sourced" workId="isbn-9785446113149">
@@ -8544,6 +8544,59 @@
       <source checkedAt="2026-11-04" access="publisher-page">https://www.piter.com/product/kreativnyy-programmist</source>
       <verificationNotes>
         <note>Метаданные сверены по странице издательства «Питер»; обложка предоставлена пользователем и соответствует ISBN.</note>
+      </verificationNotes>
+      <notes />
+    </book>
+    <book id="isbn-9785932861752" status="cross-checked" workId="isbn-9785932861752">
+      <title lang="ru">Идеальная архитектура. Ведущие специалисты о красоте программных архитектур</title>
+      <authors>
+        <author>Диомидис Спинеллис</author>
+        <author>Георгиос Гусиос</author>
+      </authors>
+      <publisher>Символ-Плюс</publisher>
+      <isbn>978-5-93286-175-2</isbn>
+      <pages>528</pages>
+      <year kind="publication">2010</year>
+      <topics>
+        <topic code="architecture" />
+      </topics>
+      <cover sourceType="user-provided" kind="cover" visualVerification="russian-title-and-isbn-reviewed">
+        <url>user-provided</url>
+        <localPath>covers/9785932861752.jpg</localPath>
+        <sourceUrl>User-provided attachment: codex-clipboard-9228f671-9ffe-4805-abea-d3adb99a4dde.png</sourceUrl>
+        <width>450</width>
+        <height>607</height>
+        <sha256>8011d2b32dd457757bce64a4937e33982ccc2c5010bc0fd67f9fdb754218a8b8</sha256>
+      </cover>
+      <source checkedAt="2026-11-04" access="publisher-page">https://www.symbol.ru/alphabet/761783.html</source>
+      <verificationNotes>
+        <note>Данные сверены с карточкой издательства; обложка предоставлена пользователем.</note>
+      </verificationNotes>
+      <notes />
+    </book>
+    <book id="isbn-9785040941179" status="cross-checked" workId="isbn-9785040941179">
+      <title lang="ru">BIG DATA. Вся технология в одной книге</title>
+      <authors>
+        <author>Андреас Вайгенд</author>
+      </authors>
+      <publisher>Бомбора</publisher>
+      <isbn>978-5-04-094117-9</isbn>
+      <pages>384</pages>
+      <year kind="publication">2018</year>
+      <topics>
+        <topic code="data-science" />
+      </topics>
+      <cover sourceType="user-provided" kind="cover" visualVerification="russian-title-and-isbn-reviewed">
+        <url>user-provided</url>
+        <localPath>covers/9785040941179.jpg</localPath>
+        <sourceUrl>User-provided attachment: codex-clipboard-4a7b61e1-cdf6-492e-b8b1-891883f5cd0f.png</sourceUrl>
+        <width>1455</width>
+        <height>2088</height>
+        <sha256>030d8818e02d1ccba006e63b4ea23a0372eee2f01d44d54f159c33718c40cd2c</sha256>
+      </cover>
+      <source checkedAt="2026-11-04" access="publisher-page">https://bombora.ru/book/34795/</source>
+      <verificationNotes>
+        <note>Данные сверены с карточкой издательства и каталогом РГБ; обложка предоставлена пользователем.</note>
       </verificationNotes>
       <notes />
     </book>

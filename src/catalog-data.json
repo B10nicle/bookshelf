@@ -3579,6 +3579,43 @@
       ],
       "coverUrl": "https://ik.imagekit.io/bookshelf/covers/9785446121410.jpg",
       "sourceUrl": "https://www.piter.com/product/kreativnyy-programmist"
+    },
+    {
+      "id": "9785932861752",
+      "isbn": "978-5-93286-175-2",
+      "title": "Идеальная архитектура. Ведущие специалисты о красоте программных архитектур",
+      "workId": "isbn-9785932861752",
+      "workTitle": "Идеальная архитектура. Ведущие специалисты о красоте программных архитектур",
+      "authors": [
+        "Диомидис Спинеллис",
+        "Георгиос Гусиос"
+      ],
+      "publisher": "Символ-Плюс",
+      "year": "2010",
+      "edition": "",
+      "topics": [
+        "architecture"
+      ],
+      "coverUrl": "https://ik.imagekit.io/bookshelf/covers/9785932861752.jpg",
+      "sourceUrl": "https://www.symbol.ru/alphabet/761783.html"
+    },
+    {
+      "id": "9785040941179",
+      "isbn": "978-5-04-094117-9",
+      "title": "BIG DATA. Вся технология в одной книге",
+      "workId": "isbn-9785040941179",
+      "workTitle": "BIG DATA. Вся технология в одной книге",
+      "authors": [
+        "Андреас Вайгенд"
+      ],
+      "publisher": "Бомбора",
+      "year": "2018",
+      "edition": "",
+      "topics": [
+        "data-science"
+      ],
+      "coverUrl": "https://ik.imagekit.io/bookshelf/covers/9785040941179.jpg",
+      "sourceUrl": "https://bombora.ru/book/34795/"
     }
   ]
 }
