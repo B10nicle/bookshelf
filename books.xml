@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalog version="1" researchedAt="2026-11-04" completeness="partial" count="185">
+<catalog version="1" researchedAt="2026-11-04" completeness="partial" count="188">
   <scope>Русскоязычные издания по JVM, языкам JVM, Kafka, компиляторам и DDD. Одна запись на ISBN; полнота рынка не подтверждена.</scope>
   <books>
     <book id="isbn-9785446113149" status="publisher-sourced" workId="isbn-9785446113149">
@@ -5065,6 +5065,85 @@
       <source checkedAt="2026-11-04" access="publisher-page">https://bombora.ru/book/34795/</source>
       <verificationNotes>
         <note>Данные сверены с карточкой издательства и каталогом РГБ; обложка предоставлена пользователем.</note>
+      </verificationNotes>
+      <notes />
+    </book>
+    <book id="isbn-9785446122325" status="cross-checked" workId="isbn-9785446122325">
+      <title lang="ru">ChatGPT. Мастер подсказок, или Как начать создавать промпты для нейросети</title>
+      <authors>
+        <author>Пётр Панда</author>
+        <author>Арина Сычева</author>
+      </authors>
+      <publisher>Питер</publisher>
+      <isbn>978-5-4461-2232-5</isbn>
+      <pages>224</pages>
+      <year kind="publication">2024</year>
+      <topics>
+        <topic code="misc" />
+      </topics>
+      <cover sourceType="user-provided" kind="cover" visualVerification="russian-title-and-isbn-reviewed">
+        <url>user-provided</url>
+        <localPath>covers/9785446122325.jpg</localPath>
+        <sourceUrl>User-provided attachment: codex-clipboard-a51f960e-94c0-489d-a64d-01bd88536cab.png</sourceUrl>
+        <width>650</width>
+        <height>941</height>
+        <sha256>fcf50c96a5984f917c9896d0c9531ed6b6d5061ff58e999b1473ee126f85592e</sha256>
+      </cover>
+      <source checkedAt="2026-11-04" access="publisher-page">https://www.labirint.ru/books/1032109/</source>
+      <verificationNotes>
+        <note>ISBN и обложка сверены с каталогом издательства; обложка предоставлена пользователем.</note>
+      </verificationNotes>
+      <notes />
+    </book>
+    <book id="isbn-9785961482331" status="cross-checked" workId="isbn-9785961482331">
+      <title lang="ru">От джуна до сеньора: Как стать востребованным разработчиком</title>
+      <authors>
+        <author>Владимир Швец</author>
+      </authors>
+      <publisher>Альпина Паблишер</publisher>
+      <isbn>978-5-9614-8233-1</isbn>
+      <pages />
+      <year kind="publication">2023</year>
+      <topics>
+        <topic code="misc" />
+      </topics>
+      <cover sourceType="user-provided" kind="cover" visualVerification="russian-title-and-isbn-reviewed">
+        <url>user-provided</url>
+        <localPath>covers/9785961482331.jpg</localPath>
+        <sourceUrl>User-provided attachment: codex-clipboard-ad5d8ca3-ab93-4ff8-b7ac-1e3a5944be71.png</sourceUrl>
+        <width>1230</width>
+        <height>1867</height>
+        <sha256>9835bb1eb62a77e9d4e2f0b8a5c13eecbf96467e64c1c5898b4f7d910a4a902e</sha256>
+      </cover>
+      <source checkedAt="2026-11-04" access="publisher-page">https://alpinabook.ru/catalog/book-ot-dzhuna-do-senora/</source>
+      <verificationNotes>
+        <note>ISBN сверен по издательству; обложка предоставлена пользователем.</note>
+      </verificationNotes>
+      <notes />
+    </book>
+    <book id="isbn-9785040908349" status="cross-checked" workId="isbn-9785040908349">
+      <title lang="ru">Сам себе программист. Как научиться программировать и устроиться в eBay?</title>
+      <authors>
+        <author>Кори Альтхофф</author>
+      </authors>
+      <publisher>Бомбора</publisher>
+      <isbn>978-5-04-090834-9</isbn>
+      <pages>208</pages>
+      <year kind="publication">2018</year>
+      <topics>
+        <topic code="misc" />
+      </topics>
+      <cover sourceType="user-provided" kind="cover" visualVerification="russian-title-and-isbn-reviewed">
+        <url>user-provided</url>
+        <localPath>covers/9785040908349.jpg</localPath>
+        <sourceUrl>User-provided attachment: codex-clipboard-5d76a90d-d1e7-4f59-8367-b89d80154972.png</sourceUrl>
+        <width>1317</width>
+        <height>2000</height>
+        <sha256>8010c51ab3c72e947abf0e305946e3a735221458da0a528dc7db480cd05e6118</sha256>
+      </cover>
+      <source checkedAt="2026-11-04" access="publisher-page">https://eksmo.ru/book/sam-sebe-programmist-ITD890878/</source>
+      <verificationNotes>
+        <note>Метаданные сверены по издательству; обложка предоставлена пользователем.</note>
       </verificationNotes>
       <notes />
     </book>

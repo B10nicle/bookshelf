@@ -3616,6 +3616,61 @@
       ],
       "coverUrl": "https://ik.imagekit.io/bookshelf/covers/9785040941179.jpg",
       "sourceUrl": "https://bombora.ru/book/34795/"
+    },
+    {
+      "id": "9785446122325",
+      "isbn": "978-5-4461-2232-5",
+      "title": "ChatGPT. Мастер подсказок, или Как начать создавать промпты для нейросети",
+      "workId": "isbn-9785446122325",
+      "workTitle": "ChatGPT. Мастер подсказок, или Как начать создавать промпты для нейросети",
+      "authors": [
+        "Пётр Панда",
+        "Арина Сычева"
+      ],
+      "publisher": "Питер",
+      "year": "2024",
+      "edition": "",
+      "topics": [
+        "misc"
+      ],
+      "coverUrl": "https://ik.imagekit.io/bookshelf/covers/9785446122325.jpg",
+      "sourceUrl": "https://www.labirint.ru/books/1032109/"
+    },
+    {
+      "id": "9785961482331",
+      "isbn": "978-5-9614-8233-1",
+      "title": "От джуна до сеньора: Как стать востребованным разработчиком",
+      "workId": "isbn-9785961482331",
+      "workTitle": "От джуна до сеньора: Как стать востребованным разработчиком",
+      "authors": [
+        "Владимир Швец"
+      ],
+      "publisher": "Альпина Паблишер",
+      "year": "2023",
+      "edition": "",
+      "topics": [
+        "misc"
+      ],
+      "coverUrl": "https://ik.imagekit.io/bookshelf/covers/9785961482331.jpg",
+      "sourceUrl": "https://alpinabook.ru/catalog/book-ot-dzhuna-do-senora/"
+    },
+    {
+      "id": "9785040908349",
+      "isbn": "978-5-04-090834-9",
+      "title": "Сам себе программист. Как научиться программировать и устроиться в eBay?",
+      "workId": "isbn-9785040908349",
+      "workTitle": "Сам себе программист. Как научиться программировать и устроиться в eBay?",
+      "authors": [
+        "Кори Альтхофф"
+      ],
+      "publisher": "Бомбора",
+      "year": "2018",
+      "edition": "",
+      "topics": [
+        "misc"
+      ],
+      "coverUrl": "https://ik.imagekit.io/bookshelf/covers/9785040908349.jpg",
+      "sourceUrl": "https://eksmo.ru/book/sam-sebe-programmist-ITD890878/"
     }
   ]
 }

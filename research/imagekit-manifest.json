@@ -926,6 +926,21 @@
       "url": "https://ik.imagekit.io/bookshelf/covers/9785932861752.jpg",
       "fileId": "6b30216aead997d09a13a5ac",
       "filePath": "/covers/9785932861752.jpg"
+    },
+    "9785040908349": {
+      "url": "https://ik.imagekit.io/bookshelf/covers/9785040908349.jpg",
+      "fileId": "6b3358d4ead997d09af5a112",
+      "filePath": "/covers/9785040908349.jpg"
+    },
+    "9785446122325": {
+      "url": "https://ik.imagekit.io/bookshelf/covers/9785446122325.jpg",
+      "fileId": "6b3358d5ead997d09af5a836",
+      "filePath": "/covers/9785446122325.jpg"
+    },
+    "9785961482331": {
+      "url": "https://ik.imagekit.io/bookshelf/covers/9785961482331.jpg",
+      "fileId": "6b3358d6ead997d09af5b4be",
+      "filePath": "/covers/9785961482331.jpg"
     }
   }
 }
